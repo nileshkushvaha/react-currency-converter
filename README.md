@@ -2,12 +2,16 @@
 
 Convert between 39 currencies with daily rates. **It keeps working when the rate service does not, and it never shows a number it is not sure about.**
 
+**[Try the live demo →](https://nileshkushvaha.github.io/react-currency-converter/)**
+
 ![React 19](https://img.shields.io/badge/React-19-12352b) ![TypeScript](https://img.shields.io/badge/TypeScript-6-12352b) ![25 tests](https://img.shields.io/badge/tests-25-12352b) [![MIT licence](https://img.shields.io/badge/licence-MIT-b3361f)](LICENSE)
 
+<a href="https://nileshkushvaha.github.io/react-currency-converter/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/dark.png">
   <img src="docs/light.png" alt="100 US dollars shown as Indian rupees on a banknote-style card, with the same amount in five other currencies below">
 </picture>
+</a>
 
 - **Reliable:** a second source, then saved rates with their date
 - **Instant:** one download covers every pair, so swapping needs no waiting
