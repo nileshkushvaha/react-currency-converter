@@ -31,7 +31,7 @@ Open http://localhost:5173.
 ## When the rate service fails
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[Open the app] --> B{First source<br>answers in 8 s?}
     B -- Yes --> C[Check the data<br>and save it]
     B -- No --> D{Second source<br>answers?}
