@@ -4,7 +4,7 @@ Convert between 39 currencies with daily rates. **It keeps working when the rate
 
 **[Try the live demo →](https://nileshkushvaha.github.io/react-currency-converter/)**
 
-![React 19](https://img.shields.io/badge/React-19-12352b) ![TypeScript](https://img.shields.io/badge/TypeScript-6-12352b) ![25 tests](https://img.shields.io/badge/tests-25-12352b) [![MIT licence](https://img.shields.io/badge/licence-MIT-b3361f)](LICENSE)
+![React 19](https://img.shields.io/badge/React-19-12352b) ![TypeScript](https://img.shields.io/badge/TypeScript-6-12352b) [![25 tests](https://img.shields.io/github/actions/workflow/status/nileshkushvaha/react-currency-converter/tests.yml?branch=main&label=25%20tests)](https://github.com/nileshkushvaha/react-currency-converter/actions/workflows/tests.yml) [![MIT licence](https://img.shields.io/badge/licence-MIT-b3361f)](LICENSE)
 
 <a href="https://nileshkushvaha.github.io/react-currency-converter/">
 <picture>
